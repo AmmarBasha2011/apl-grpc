@@ -1,0 +1,20 @@
+{
+  "name": "grpc",
+  "package": "grpcio",
+  "version": "1.0.0",
+  "title": "مكتبة grpc — استدعاء gRPC للغة APL",
+  "description": "استدعاء gRPC. كلمات عربية للغة APL تلف حزمة grpc.",
+  "entry": "grpc_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "grpcio"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "grpc"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-grpc"
+}
